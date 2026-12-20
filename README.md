@@ -1,5 +1,3 @@
-# Hey, I'm Harry 👋
-
 ### Aspiring Cybersecurity Professional | Software Developer | Security Enthusiast
 
 I'm an aspiring cybersecurity professional with a strong interest in penetration testing, ethical hacking, vulnerability research and software development.
@@ -105,7 +103,6 @@ I'm particularly interested in roles that involve problem-solving, understanding
 
 - **GitHub:** https://github.com/xUkzHaz
 - **LinkedIn:** N/A
-- **Email:** h4rryclark@outlook.com
 
 ---
 
